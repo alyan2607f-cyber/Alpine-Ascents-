@@ -6,6 +6,26 @@
       "location": "Pakistan"
     },
     {
+      "name": "American Alpine Club",
+      "description": "A non-profit organization that promotes climbing, mountaineering and outdoor adventure in the United States.",
+      "location": "United States"
+    },
+    {
+      "name": "British Mountaineering Council",
+      "description": "An organization that supports climbing, hill walking and mountaineering in the United Kingdom.",
+      "location": "United Kingdom"
+    },
+    {
+      "name": "International Climbing and Mountaineering Federation (UIAA)",
+      "description": "The global governing body for climbing and mountaineering, promoting safety, ethics and environmental responsibility.",
+      "location": "International"
+    },
+    {
+      "name": "The Himalayan Club",
+      "description": "An organization dedicated to the exploration and study of the Himalayas, supporting mountaineering and research.",
+      "location": "India"
+      },
+    {
       "name": "UIAA",
       "description": "The International Climbing and Mountaineering Federation supports the global climbing community.",
       "location": "International"
@@ -15,10 +35,7 @@
       "description": "An organization with a long history of supporting Himalayan exploration and mountain knowledge.",
       "location": "India"
     }
-  ],
-
-  
- 
+    ],
 
   
   "guardians": [
