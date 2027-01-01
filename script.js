@@ -392,4 +392,37 @@ document.addEventListener("DOMContentLoaded", function () {
 
 });
 
+// LIVE DATE AND TIME made by alyan ya thora muskil kaam ka 
+function updateDateTime() {
+
+    const now = new Date();
+
+    const date = new Intl.DateTimeFormat("en-PK", {
+        timeZone: "Asia/Karachi",
+        day: "2-digit",
+        month: "short",
+        year: "numeric"
+    }).format(now);
+
+    const time = new Intl.DateTimeFormat("en-PK", {
+        timeZone: "Asia/Karachi",
+        hour: "2-digit",
+        minute: "2-digit",
+        second: "2-digit",
+        hour12: true
+    }).format(now);
+
+    document.querySelectorAll(".currentDate").forEach(function(element) {
+        element.textContent = date;
+    });
+
+    document.querySelectorAll(".currentTime").forEach(function(element) {
+        element.textContent = time;
+    });
+}
+
+updateDateTime();
+
+setInterval(updateDateTime, 1000);
+
 // javascript ya katam made by ALYAN===========>

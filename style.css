@@ -2308,6 +2308,67 @@ body {
     border: none;
 }
 
+
+/* BOTTOM DATE TIME MARQUEE */
+
+.bottom-ticker {
+    position: fixed;
+    bottom: 15px;
+    right: 20px;
+    width: 38%;
+    height: 30px;
+    padding: 0 12px;
+    overflow: hidden;
+    background: #14232c;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+    border-radius: 8px;
+    box-sizing: border-box;
+    z-index: 9999;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.18);
+}
+
+.ticker-track {
+    display: flex;
+    width: max-content;
+    align-items: center;
+    animation: marquee 25s linear infinite;
+}
+
+.ticker-group {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    padding-right: 45px;
+    flex-shrink: 0;
+}
+
+.ticker-group span {
+    font-size: 12px;
+    flex-shrink: 0;
+}
+
+.ticker-group strong {
+    color: #D98B45;
+}
+
+@keyframes marquee {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+.bottom-ticker:hover .ticker-track {
+    animation-play-state: paused;
+}
+
+
 /* ==============================
    TABLET RESPONSIVE
 ============================== */
@@ -3206,3 +3267,10 @@ body {
         min-height: 350px;
     }
 }
+
+
+
+
+
+
+
